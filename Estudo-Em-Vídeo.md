@@ -1,0 +1,1 @@
+Sistema para escolas e empresas, para criação de bases de conhecimento e modernização dos sistemas de ensino.
